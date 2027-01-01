@@ -1,6 +1,6 @@
 # Neutron packages
 
-**Not open yet.** The first packages are being prepared.
+To install Neutron from these packages, follow [Install with your package manager](https://neutronproject.org/wiki/start/basics/install-packages/).
 
 The package repository of [Neutron](https://github.com/Nico-LaFoucate/Neutron) for Arch, CachyOS, EndeavourOS, Manjaro, Ubuntu, Linux Mint, Pop!_OS and Debian.
 
