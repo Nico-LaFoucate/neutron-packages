@@ -1,0 +1,40 @@
+Package: neutron-collider
+Version: 1.0.0~beta.65-1
+Architecture: amd64
+Maintainer: Neutron Project <noreply@neutronproject.org>
+Installed-Size: 266784
+Section: graphics
+Priority: optional
+Homepage: https://neutronproject.org
+Depends: python3, cabextract, xdg-utils, hicolor-icon-theme, desktop-file-utils, shared-mime-info, kmod, libc6:i386, libwayland-client0:i386, libwayland-egl1:i386, libxkbcommon0:i386, libxkbregistry0:i386, libfreetype6:i386, libfontconfig1:i386, libgnutls30t64:i386, libx11-6:i386, libxext6:i386, libxcb1:i386, libxcb-randr0:i386, libxrender1:i386, libxrandr2:i386, libxi6:i386, libxcursor1:i386, libxfixes3:i386, libxcomposite1:i386, libc6 (>= 2.39), libgcc-s1, libstdc++6, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libxkbregistry0, libfreetype6, libfontconfig1, libgnutls30t64, libx11-6, libx11-xcb1, libxext6, libxcb1, libxcb-randr0, libxrender1, libxrandr2, libxi6, libxcursor1, libxfixes3, libxcomposite1, libvulkan1, libgl1, libegl1, libgbm1, libdrm2, libexpat1, libfribidi0, libharfbuzz0b, libgmp10, libgpg-error0, libcom-err2, zlib1g
+Recommends: neutron-repository, mesa-vulkan-drivers, vulkan-tools
+Suggests: libgl1:i386, libegl1:i386, libgl1-mesa-dri:i386, libvulkan1:i386, mesa-vulkan-drivers:i386
+Filename: pool/neutron-collider_1.0.0-beta.65-1_amd64.deb
+Size: 63713736
+SHA256: 021f7ccf90049b5845f787357b4412a9063f8ee6d9dbd42ad5277175351ed354
+Description: run Adobe Creative Cloud apps on Linux (CLI, Mud Hut, Collider)
+ The neutron command, the Mud Hut installer and Collider, the app. Neutron's Wine
+ runtime and Microsoft's components are not in this package: "neutron setup", or
+ Set up in Collider, downloads them into your home folder.
+ .
+ You need your own licensed Adobe apps. Neutron contains no Adobe code and is not
+ affiliated with or endorsed by Adobe.
+ .
+ Needs 32-bit libraries: sudo dpkg --add-architecture i386
+
+Package: neutron-repository
+Version: 20270101
+Architecture: all
+Maintainer: Neutron Project <noreply@neutronproject.org>
+Section: misc
+Priority: optional
+Homepage: https://neutronproject.org
+Depends: apt (>= 2.4)
+Filename: pool/neutron-repository_20270101_all.deb
+Size: 2372
+SHA256: 8533ec2b50f213ae81faa4000910e16e6515546139123896a997eebdb86133f7
+Description: adds Neutron's package repository to this computer
+ Installs the repository's address and the key that signs it, and lets the system
+ install 32-bit (i386) libraries, which Neutron's Wine runtime needs.
+ .
+ Key fingerprint: EF8822D82DAE988CE4E29418AD60F1E112C32CEF
