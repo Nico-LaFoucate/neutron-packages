@@ -2,12 +2,12 @@ Origin: Neutron Project
 Label: Neutron
 Suite: stable
 Codename: stable
-Date: Fri, 01 Jan 2027 18:12:14 UTC
+Date: Fri, 01 Jan 2027 18:55:54 UTC
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: Neutron for Debian, Ubuntu and their relatives
 SHA256:
- 7be1ad87acbf64a36f02bcb64ac4f328657f1705b8b4f96037732534c05c9eac 2522 main/binary-amd64/Packages
- d4aeba8e2e92c61df644e9aa87c1f3108e1f147583707fa3609b60ad82f01f81 1178 main/binary-amd64/Packages.gz
- ab537edd87f51dbefc6669afa005694dce3d9a083c6fbef9c08c84c56b03b8e6 1256 main/binary-amd64/Packages.xz
+ 99097cb89f748853d5b07b3f25958b6b444c0710f8dbde2de747651e393caea2 2522 main/binary-amd64/Packages
+ 8786927f628208726bb9b5db358a5163c5e7271fc58357c8e44a4d5ec08be86c 1176 main/binary-amd64/Packages.gz
+ d78ab615faa381eac147fae6ebe14447d8370d9a77ab7054bcbc1d53bd9fdab5 1256 main/binary-amd64/Packages.xz
