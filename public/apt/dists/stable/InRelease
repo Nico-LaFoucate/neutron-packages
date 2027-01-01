@@ -5,20 +5,20 @@ Origin: Neutron Project
 Label: Neutron
 Suite: stable
 Codename: stable
-Date: Fri, 01 Jan 2027 18:55:54 UTC
+Date: Fri, 01 Jan 2027 21:57:28 UTC
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: Neutron for Debian, Ubuntu and their relatives
 SHA256:
- 99097cb89f748853d5b07b3f25958b6b444c0710f8dbde2de747651e393caea2 2522 main/binary-amd64/Packages
- 8786927f628208726bb9b5db358a5163c5e7271fc58357c8e44a4d5ec08be86c 1176 main/binary-amd64/Packages.gz
- d78ab615faa381eac147fae6ebe14447d8370d9a77ab7054bcbc1d53bd9fdab5 1256 main/binary-amd64/Packages.xz
+ c85b1937452453939a96293606f99b993aecae3d2ed027b138a8da60c46398ec 2522 main/binary-amd64/Packages
+ 302e4601097f54002456a2347a4c8a0e71904e6187eac9b0a1803f6ee7aa3a4f 1175 main/binary-amd64/Packages.gz
+ 77c046a6dad172f856f5fc6868c66f50166cd059931f9bad3a101dfaec2b8983 1256 main/binary-amd64/Packages.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSYK4WK3GwZJVp59CX+wCxQIO32zwUCazf2ugAKCRD+wCxQIO32
-z8GyAP0UiDEvl3QybqTANZGWytrWblOVj0CW/5rkTVwvL6v7sQD/Sr/b57RnLiU7
-RneUXTs7p7MoYsPYQSbUhnQwPBMl2wY=
-=MXEK
+iHUEARYKAB0WIQSYK4WK3GwZJVp59CX+wCxQIO32zwUCazghSAAKCRD+wCxQIO32
+zxMhAQCxOqDBE4Nr9pbDcKuz+HXu4JI+3ZumovBaTM4q0cDALAD+N+PpsPKhrYPe
+2S3XwO56DfVIuOmOr3Gm81Ik2oCRFQs=
+=dBHY
 -----END PGP SIGNATURE-----
