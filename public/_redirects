@@ -3,7 +3,8 @@
 /apt/pool/neutron-collider_1.0.0-beta.66-1_amd64.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.03/neutron-collider_1.0.0-beta.66-1_amd64.deb 302
 /apt/pool/neutron-collider_1.0.0-beta.67-1_amd64.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.04/neutron-collider_1.0.0-beta.67-1_amd64.deb 302
 /apt/pool/neutron-collider_1.0.0-beta.68-1_amd64.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-collider_1.0.0-beta.68-1_amd64.deb 302
-/apt/pool/neutron-repository_20270101_all.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-repository_20270101_all.deb 302
+/apt/pool/neutron-collider_1.0.0-beta.69-1_amd64.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-collider_1.0.0-beta.69-1_amd64.deb 302
+/apt/pool/neutron-repository_20270101_all.deb https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-repository_20270101_all.deb 302
 /arch/x86_64/neutron-collider-1.0.0beta65-1-x86_64.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.01/neutron-collider-1.0.0beta65-1-x86_64.pkg.tar.zst 302
 /arch/x86_64/neutron-collider-1.0.0beta65-1-x86_64.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.01/neutron-collider-1.0.0beta65-1-x86_64.pkg.tar.zst.sig 302
 /arch/x86_64/neutron-collider-1.0.0beta65-2-x86_64.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.02/neutron-collider-1.0.0beta65-2-x86_64.pkg.tar.zst 302
@@ -14,5 +15,7 @@
 /arch/x86_64/neutron-collider-1.0.0beta67-1-x86_64.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.04/neutron-collider-1.0.0beta67-1-x86_64.pkg.tar.zst.sig 302
 /arch/x86_64/neutron-collider-1.0.0beta68-1-x86_64.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-collider-1.0.0beta68-1-x86_64.pkg.tar.zst 302
 /arch/x86_64/neutron-collider-1.0.0beta68-1-x86_64.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-collider-1.0.0beta68-1-x86_64.pkg.tar.zst.sig 302
-/arch/x86_64/neutron-keyring-20270101-1-any.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-keyring-20270101-1-any.pkg.tar.zst 302
-/arch/x86_64/neutron-keyring-20270101-1-any.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.05/neutron-keyring-20270101-1-any.pkg.tar.zst.sig 302
+/arch/x86_64/neutron-collider-1.0.0beta69-1-x86_64.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-collider-1.0.0beta69-1-x86_64.pkg.tar.zst 302
+/arch/x86_64/neutron-collider-1.0.0beta69-1-x86_64.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-collider-1.0.0beta69-1-x86_64.pkg.tar.zst.sig 302
+/arch/x86_64/neutron-keyring-20270101-1-any.pkg.tar.zst https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-keyring-20270101-1-any.pkg.tar.zst 302
+/arch/x86_64/neutron-keyring-20270101-1-any.pkg.tar.zst.sig https://github.com/Nico-LaFoucate/neutron-packages/releases/download/2027.01.06/neutron-keyring-20270101-1-any.pkg.tar.zst.sig 302
